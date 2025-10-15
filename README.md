@@ -39,17 +39,14 @@ Avoid collisions with obstacles and plan your moves carefully to reach the goal 
 
 
 Stage 1:
-```md
 ![Gameplay Screenshot](Assets/Screenshots/Gameplay1_Stage1.png)
 ![Gameplay Screenshot](Assets/Screenshots/Gameplay2_Stage1.png)
 
 Stage 2:
-```md
 ![Gameplay Screenshot](Assets/Screenshots/Gameplay1_Stage2.png)
 ![Gameplay Screenshot](Assets/Screenshots/Gameplay2_Stage2.png)
 
 Stage 3:
-```md
 ![Gameplay Screenshot](Assets/Screenshots/Gameplay1_Stage3.png)
 ![Gameplay Screenshot](Assets/Screenshots/Gameplay2_Stage3.png)
 
