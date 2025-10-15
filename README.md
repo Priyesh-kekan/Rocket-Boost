@@ -28,7 +28,7 @@ Avoid collisions with obstacles and plan your moves carefully to reach the goal 
 
 ---
 
-## 🧠 Built With
+### 🛠 Technologies Used
 
 - **Engine:** Unity  
 - **Language:** C#  
