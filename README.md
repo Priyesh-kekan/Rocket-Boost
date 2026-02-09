@@ -5,6 +5,13 @@ Use your precision and control to find the safest path to reach the next platfor
 
 ---
 
+## 📸 Game Preview
+
+[![Watch the video](https://img.youtube.com/vi/iMUXpxweKCQ/maxresdefault.jpg)](https://youtu.be/iMUXpxweKCQ)
+**Watch the demo video on YouTube**
+
+---
+
 ## 🎮 Gameplay
 
 Navigate through each level using your rocket’s boost ability to jump between platforms.  
