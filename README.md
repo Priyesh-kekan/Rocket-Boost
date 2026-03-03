@@ -7,7 +7,7 @@ Use your precision and control to find the safest path to reach the next platfor
 
 ## 📸 Game Preview
 
-[![Watch the video](https://img.youtube.com/vi/iMUXpxweKCQ/maxresdefault.jpg)](https://youtu.be/iMUXpxweKCQ)
+[![Watch the video](https://img.youtube.com/vi/VtptbvuRXdc/maxresdefault.jpg)](https://youtu.be/VtptbvuRXdc)
 **Watch the demo video on YouTube**
 
 ---
